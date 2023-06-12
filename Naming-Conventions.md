@@ -67,7 +67,7 @@ src
 │  ├─ router
 ```
  
-> Example libraries: Automapper, Swagger-typescript-api, typesafe-routes
+> Example libraries: automapper, swagger-typescript-api, typesafe-routes
 ## Providers
 Contains various provider components responsible for providing essential functionalities and data to other components of the application.
 
