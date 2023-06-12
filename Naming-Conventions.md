@@ -181,15 +181,18 @@ src
 ├─ features
 │  ├─ accounts
 │  │  ├─ index.tsx
-
+```
+```js
 export const AccountMain = () = {}
-
+```
+```
 src
 ├─ features
 │  ├─ accounts
 │  │  ├─ view
 │  │  │  ├─ index.tsx
-
+```
+```js
 export const AccountView = () = {}
 ```
 ## Types/Interfaces
@@ -200,20 +203,22 @@ Example:
 src
 ├─ types
 │  ├─ index.ts
-
+```
+```js
 export interface BreadCrumbLink {}
-
 export type GridDataState {}
 ```
+
 ## Variables and Constants
 Camel case naming convention is used for variables and constants
 
 Example:
-```
-let modelName = "contact"
 
-const defaultFilterOrder = "first name"
+```js
+let modelName = "contact"
+const defaultFilterOrder = "asc"
 ```
+
 ## Style files
 Component specific style files are grouped in the same directory as the component.
 
@@ -243,9 +248,3 @@ src
 ```
 # Summary
 There are various naming conventions available in the industry. In order to maintain code consistency and promote effective collaboration, it is essential to adhere to a single naming convention within a project.
- 
-
-
-
-
-
