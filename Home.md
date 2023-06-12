@@ -115,41 +115,133 @@ src
 │  ├─ general-helper.ts
 │  ├─ import-file-helper.ts
 ```
- 
-Naming guidelines
-Directory naming
+# Naming guidelines
+## Directory naming
 Kebab case naming convention is followed for any directory in the project.
+
 Example:
- 
-File naming
+```
+src
+├─ components
+├─ data-list
+├─ features
+│  ├─ email-templates
+```
+## File naming
 Kebab case naming convention is followed for any custom file in the project.
+
 Example:
- 
-Components
+```
+src
+├─ components
+│  ├─ app-header
+│  │  ├─ index.tsx
+├─ hooks
+│  ├─ notification-service-hook.ts
+├─ providers
+│  ├─ auth-provider.tsx
+├─ utils
+│  ├─ constants.ts
+```
+## Components
 A component is grouped into a directory and every directory has a root file named index.tsx which includes the root component.
 
 A directory can have multiple components grouped into folders.
+
 Example:
- 
+```
+src
+├─ components
+│  ├─ app-header
+│  │  ├─ index.tsx
+├─ features
+│  ├─ accounts
+│  │  ├─ index.tsx
+│  │  ├─ add
+│  │  │  ├─ index.tsx
+│  │  ├─ edit
+│  │  │  ├─ index.tsx
+```
 Any supporting/sub component file can be named by the component name within the same directory.
+
 Example:
- 
+```
+src
+├─ features
+│  ├─ accounts
+│  │  ├─ index.tsx
+│  │  ├─ sub-component.tsx
+```
 Component name within the file is followed pascal case naming convention.
+
 Examples:
- 
- 
-Types/Interfaces
+```
+src
+├─ components
+├─ features
+│  ├─ accounts
+│  │  ├─ index.tsx
+
+export const AccountMain = () = {}
+
+src
+├─ features
+│  ├─ accounts
+│  │  ├─ view
+│  │  │  ├─ index.tsx
+
+export const AccountView = () = {}
+```
+## Types/Interfaces
 Pascal case naming convention is used for custom type/interface names.
+
 Example:
- 
-Style files
+```
+src
+├─ types
+│  ├─ index.ts
+
+export interface BreadCrumbLink {}
+
+export type GridDataState {}
+```
+## Variables and Constants
+Camel case convention is used for variables and constants
+
+Example:
+```
+let modelName = "contact"
+
+const defaultFilterOrder = "first name"
+```
+## Style files
 Component specific style files are grouped in the same directory as the component.
+
 Style files naming can follow below conventions:
+
 Example:
- 
-Test files
+```
+src
+├─ components
+│  ├─ module-wrapper
+│  │  ├─ index.tsx
+│  │  ├─ index.styled.ts
+│  │  ├─ style.css
+```
+## Test files
 Component specific test files are grouped in the same directory as the component.
+
 Example:
+```
+src
+├─ features
+│  ├─ accounts
+│  │  ├─ add
+│  │  │  ├─ index.tsx
+│  │  │  ├─ index.test.ts
+
+```
+# Summary
  
 
 
