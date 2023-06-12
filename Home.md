@@ -172,7 +172,7 @@ src
 │  │  ├─ index.tsx
 │  │  ├─ sub-component.tsx
 ```
-Component name within the file is followed pascal case naming convention.
+Component name in the file is followed pascal case naming convention.
 
 Examples:
 ```
@@ -193,7 +193,7 @@ src
 export const AccountView = () = {}
 ```
 ## Types/Interfaces
-Pascal case naming convention is used for custom type/interface names.
+Pascal case naming convention is used to define custom type/interface names.
 
 Example:
 ```
@@ -206,7 +206,7 @@ export interface BreadCrumbLink {}
 export type GridDataState {}
 ```
 ## Variables and Constants
-Camel case convention is used for variables and constants
+Camel case naming convention is used for variables and constants
 
 Example:
 ```
@@ -242,6 +242,7 @@ src
 
 ```
 # Summary
+There are various naming conventions available in the industry. In order to maintain code consistency and promote effective collaboration, it is essential to adhere to a single naming convention within a project.
  
 
 
